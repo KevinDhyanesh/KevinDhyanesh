@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-labelledby="t d">
+<title id="t">Crop Suggestion</title><desc id="d">Historical yield explorer. Random Forest suggests one of five crops from soil, weather and location, paired with India-wide FAOSTAT yield records. Built with Python, Flask, scikit-learn, Random Forest.</desc>
+<style>
+ .in { opacity: 0; animation: in .8s ease-out .15s forwards; }
+ @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+ .run { stroke-dasharray: 140 1552; animation: run 6s linear infinite; }
+ @keyframes run { to { stroke-dashoffset: -1692; } }
+ @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect x="4" y="4" width="592" height="242" rx="16" fill="#0D1219" stroke="#222B38" stroke-width="1.5"/>
+<rect class="run" x="4" y="4" width="592" height="242" rx="16" fill="none" stroke="#F5C451" stroke-width="2"/>
+<g class="in">
+<text x="32" y="46" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#F5C451" letter-spacing="1.5">MACHINE LEARNING</text>
+<text x="32" y="82" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#E6EDF3">Crop Suggestion</text>
+<text x="32" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8B98A8">Historical yield explorer</text>
+<path d="M32 122H568" stroke="#1C2533"/>
+<text x="32" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#AAB6C4">Random Forest suggests one of five crops from soil, weather and</text><text x="32" y="164" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#AAB6C4">location, paired with India-wide FAOSTAT yield records.</text>
+<g><rect x="32" y="198" width="62" height="26" rx="13" fill="#F5C451" fill-opacity=".1" stroke="#F5C451" stroke-opacity=".45"/><text x="63" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#F5C451">Python</text></g><g><rect x="101.6" y="198" width="54" height="26" rx="13" fill="#F5C451" fill-opacity=".1" stroke="#F5C451" stroke-opacity=".45"/><text x="129" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#F5C451">Flask</text></g><g><rect x="163.6" y="198" width="107" height="26" rx="13" fill="#F5C451" fill-opacity=".1" stroke="#F5C451" stroke-opacity=".45"/><text x="217" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#F5C451">scikit-learn</text></g><g><rect x="278.79999999999995" y="198" width="115" height="26" rx="13" fill="#F5C451" fill-opacity=".1" stroke="#F5C451" stroke-opacity=".45"/><text x="336" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#F5C451">Random Forest</text></g>
+</g>
+<g transform="translate(486 80)">
+  <rect x="0" width="12" rx="3" fill="#F5C451" y="-20" height="20"><animate attributeName="height" values="4;20;20;4" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="-4;-20;-20;-4" dur="3s" repeatCount="indefinite"/></rect>
+  <rect x="20" width="12" rx="3" fill="#F5C451" y="-34" height="34"><animate attributeName="height" values="4;34;34;4" dur="3s" begin=".2s" repeatCount="indefinite"/><animate attributeName="y" values="-4;-34;-34;-4" dur="3s" begin=".2s" repeatCount="indefinite"/></rect>
+  <rect x="40" width="12" rx="3" fill="#F5C451" y="-28" height="28"><animate attributeName="height" values="4;28;28;4" dur="3s" begin=".4s" repeatCount="indefinite"/><animate attributeName="y" values="-4;-28;-28;-4" dur="3s" begin=".4s" repeatCount="indefinite"/></rect>
+  <rect x="60" width="12" rx="3" fill="#F5C451" y="-44" height="44"><animate attributeName="height" values="4;44;44;4" dur="3s" begin=".6s" repeatCount="indefinite"/><animate attributeName="y" values="-4;-44;-44;-4" dur="3s" begin=".6s" repeatCount="indefinite"/></rect></g>
+</svg>

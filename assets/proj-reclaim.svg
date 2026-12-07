@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-labelledby="t d">
+<title id="t">Reclaim E-Waste</title><desc id="d">Device tracking and assessment. Device repairs and handovers recorded on a local Ethereum chain, with 3D condition previews, QR device passports and ML outlooks. Built with Python, Streamlit, Solidity, Web3.py, Three.js.</desc>
+<style>
+ .in { opacity: 0; animation: in .8s ease-out .15s forwards; }
+ @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+ .run { stroke-dasharray: 140 1552; animation: run 6s linear infinite; }
+ @keyframes run { to { stroke-dashoffset: -1692; } }
+ @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect x="4" y="4" width="592" height="242" rx="16" fill="#0D1219" stroke="#222B38" stroke-width="1.5"/>
+<rect class="run" x="4" y="4" width="592" height="242" rx="16" fill="none" stroke="#B8F35A" stroke-width="2"/>
+<g class="in">
+<text x="32" y="46" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#B8F35A" letter-spacing="1.5">BLOCKCHAIN · ML</text>
+<text x="32" y="82" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#E6EDF3">Reclaim E-Waste</text>
+<text x="32" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8B98A8">Device tracking and assessment</text>
+<path d="M32 122H568" stroke="#1C2533"/>
+<text x="32" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#AAB6C4">Device repairs and handovers recorded on a local Ethereum chain,</text><text x="32" y="164" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#AAB6C4">with 3D condition previews, QR device passports and ML outlooks.</text>
+<g><rect x="32" y="198" width="62" height="26" rx="13" fill="#B8F35A" fill-opacity=".1" stroke="#B8F35A" stroke-opacity=".45"/><text x="63" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#B8F35A">Python</text></g><g><rect x="101.6" y="198" width="84" height="26" rx="13" fill="#B8F35A" fill-opacity=".1" stroke="#B8F35A" stroke-opacity=".45"/><text x="144" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#B8F35A">Streamlit</text></g><g><rect x="194.0" y="198" width="77" height="26" rx="13" fill="#B8F35A" fill-opacity=".1" stroke="#B8F35A" stroke-opacity=".45"/><text x="232" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#B8F35A">Solidity</text></g><g><rect x="278.8" y="198" width="69" height="26" rx="13" fill="#B8F35A" fill-opacity=".1" stroke="#B8F35A" stroke-opacity=".45"/><text x="313" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#B8F35A">Web3.py</text></g><g><rect x="356.0" y="198" width="77" height="26" rx="13" fill="#B8F35A" fill-opacity=".1" stroke="#B8F35A" stroke-opacity=".45"/><text x="394" y="215" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#B8F35A">Three.js</text></g>
+</g>
+<g transform="translate(476 50)">
+  <rect width="22" height="22" rx="5" fill="none" stroke="#B8F35A" stroke-width="2"/>
+  <rect x="34" width="22" height="22" rx="5" fill="none" stroke="#B8F35A" stroke-width="2"/>
+  <rect x="68" width="22" height="22" rx="5" fill="#B8F35A"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.3;.85;1" dur="3s" repeatCount="indefinite"/></rect>
+  <path d="M22 11h12M56 11h12" stroke="#B8F35A" stroke-width="2" stroke-dasharray="12" stroke-dashoffset="12"><animate attributeName="stroke-dashoffset" values="12;0;0;12" keyTimes="0;.3;.85;1" dur="3s" repeatCount="indefinite"/></path></g>
+</svg>
