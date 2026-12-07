@@ -1,4 +1,4 @@
-<img src="assets/header.svg?v=3" alt="Kevin Dhyanesh V.R: CS and Business Systems student" width="100%"/>
+<img src="assets/banner.svg?v=3" alt="Kevin Dhyanesh V.R: CS and Business Systems student" width="100%"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kevin-dhyanesh-vr-3480a7357"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -7,7 +7,7 @@
 
 <img src="assets/t-about.svg?v=3" alt="01 About me" width="100%"/>
 
-<img src="assets/about.svg?v=3" alt="CS and Business Systems student. Works across machine learning, data analytics and web apps. Always learning, always building." width="100%"/>
+<img src="assets/about-me.svg?v=3" alt="CS and Business Systems student. Works across machine learning, data analytics and web apps. Always learning, always building." width="100%"/>
 
 <img src="assets/t-projects.svg?v=3" alt="02 Featured projects" width="100%"/>
 
