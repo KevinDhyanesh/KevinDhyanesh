@@ -3,12 +3,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kevin-dhyanesh-vr-3480a7357"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/KevinDhyanesh?tab=repositories"><img src="assets/badge-projects.svg" alt="Browse projects" height="28"/></a>
-  <img src="assets/badge-location.svg" alt="Based in Chennai, India" height="28"/>
 </p>
 
 <img src="assets/t-about.svg" alt="01 About me" width="100%"/>
 
-<img src="assets/about.svg" alt="CS and Business Systems student, graduating 2027. Works across machine learning, data analytics and web apps. Always learning, always building." width="100%"/>
+<img src="assets/about.svg" alt="CS and Business Systems student. Works across machine learning, data analytics and web apps. Always learning, always building." width="100%"/>
 
 <img src="assets/t-projects.svg" alt="02 Featured projects" width="100%"/>
 

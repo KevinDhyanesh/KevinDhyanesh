@@ -75,9 +75,6 @@
         <text class="role r3" y="246" fill="#E6EDF3">Machine learning · Data analytics · Web apps</text>
       </g>
     </g>
-    <g class="rise d4">
-      <text x="72" y="292" class="mono" font-size="15" fill="#5B6878">Chennai, India  ·  B.Tech CSBS, class of 2027</text>
-    </g>
 
     <!-- right: orbit -->
     <g transform="translate(960 170)">
