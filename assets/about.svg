@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">About Kevin</title>
+  <desc id="d">A terminal typing out: Computer Science and Business Systems student, graduating 2027. Works across machine learning, data analytics and web apps. Always learning, always building.</desc>
+  <defs>
+    <clipPath id="c1"><rect x="56" y="96" width="0" height="34"><animate attributeName="width" from="0" to="1100" begin="0.4s" dur="1.6s" fill="freeze" calcMode="linear"/></rect></clipPath>
+    <clipPath id="c2"><rect x="56" y="136" width="0" height="34"><animate attributeName="width" from="0" to="1100" begin="2.2s" dur="1.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="56" y="176" width="0" height="34"><animate attributeName="width" from="0" to="1100" begin="4.2s" dur="1.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="56" y="216" width="0" height="34"><animate attributeName="width" from="0" to="1100" begin="6.2s" dur="1.2s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x=".5" y=".5" width="1199" height="299" rx="16" fill="#0D1219" stroke="#222B38"/>
+  <path d="M.5 48.5H1199.5" stroke="#222B38"/>
+  <circle cx="30" cy="24" r="7" fill="#FF7A59"/>
+  <circle cx="54" cy="24" r="7" fill="#F5C451"/>
+  <circle cx="78" cy="24" r="7" fill="#B8F35A"/>
+  <text x="600" y="30" text-anchor="middle" class="mono" font-size="15" fill="#5B6878">about-me.sh</text>
+
+  <g class="mono" font-size="20">
+    <g clip-path="url(#c1)"><text x="56" y="120" fill="#8B98A8"><tspan fill="#B8F35A">$</tspan> cat about.txt</text></g>
+    <g clip-path="url(#c2)"><text x="56" y="160" fill="#E6EDF3"><tspan fill="#5CE1E6">CS &amp; Business Systems</tspan> student, graduating 2027 (CGPA 8.36).</text></g>
+    <g clip-path="url(#c3)"><text x="56" y="200" fill="#E6EDF3">I work across <tspan fill="#5CE1E6">machine learning</tspan>, <tspan fill="#5CE1E6">data analytics</tspan> and <tspan fill="#5CE1E6">web apps</tspan>.</text></g>
+    <g clip-path="url(#c4)"><text x="56" y="240" fill="#E6EDF3"><tspan fill="#B8F35A">→</tspan> Always learning, always <tspan fill="#FF7A59">building</tspan>.</text></g>
+  </g>
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="7.4s" fill="freeze"/>
+    <rect class="cursor" x="56" y="258" width="11" height="22" fill="#B8F35A"/>
+  </g>
+</svg>
