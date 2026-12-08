@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-label="Selected work">
+<style> .tx { fill: #1F2340; } .ln { stroke: #CFD0E6; }
+ @media (prefers-color-scheme: dark) { .tx { fill: #EDEBFA; } .ln { stroke: #2C3157; } }
+ .draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: d 2s cubic-bezier(.6,0,.2,1) .2s forwards; }
+ @keyframes d { to { stroke-dashoffset: 0; } }
+ @media (prefers-reduced-motion: reduce) { .draw { animation: none; stroke-dashoffset: 0; } } </style>
+<text class="tx" x="2" y="50" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="38">Selected work</text>
+<circle cx="254" cy="38" r="4.5" fill="#F7B07C"/>
+<path class="ln draw" d="M274 38.5H1198" stroke-width="1.2"/>
+</svg>

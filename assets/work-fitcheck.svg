@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">FitCheck</title><desc id="d">Clothing size recommendation. Reads a brand&#x27;s size-chart photo, detects inches or centimetres and recommends the best size with a fit score. Built with JavaScript, HTML, CSS.</desc>
+<defs><radialGradient id="g" cx="0.17" cy=".5" r=".55"><stop offset="0" stop-color="#F2A7C3" stop-opacity=".10"/><stop offset="1" stop-color="#F2A7C3" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="320" rx="22" fill="#161A33"/>
+<rect width="1200" height="320" rx="22" fill="url(#g)"/>
+<text x="470" y="96" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="46" fill="#EDEBFA">FitCheck</text>
+<text x="472" y="128" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#F2A7C3">Clothing size recommendation</text>
+<text x="470" y="168" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">Reads a brand&#x27;s size-chart photo, detects inches or centimetres</text><text x="470" y="198" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">and recommends the best size with a fit score.</text>
+<text x="472" y="262" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#9196BC">JavaScript, HTML, CSS</text>
+<g transform="translate(30 10)"><g transform="translate(10 -6)">
+<path d="M150 60L120 72L92 110L118 126L134 106V236H266V106L282 126L308 110L280 72L250 60Q236 82 200 82Q164 82 150 60Z" fill="#F2A7C3" fill-opacity=".06" stroke="#EDEBFA" stroke-opacity=".75" stroke-width="2" stroke-linejoin="round"/>
+<g stroke="#F2A7C3" stroke-width="2"><path d="M134 140H266" stroke-dasharray="4 5"/><path d="M134 132V148M266 132V148"/></g>
+<rect x="134" y="134" width="0" height="12" fill="#F2A7C3" opacity=".35"><animate attributeName="width" values="0;132;132;0" keyTimes="0;.35;.85;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".5 0 .3 1;0 0 1 1;.5 0 .5 1"/></rect>
+<text x="200" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9196BC">chest 96 cm</text>
+<circle cx="146" cy="275" r="17" fill="none" stroke="#F2A7C3" stroke-width="2">
+ <animate attributeName="cx" values="146;254;182;182;146" keyTimes="0;.3;.45;.9;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".5 0 .3 1;.5 0 .3 1;0 0 1 1;.5 0 .5 1"/>
+</circle>
+<text x="146" y="282" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="20" fill="#EDEBFA" fill-opacity=".8">S</text><text x="182" y="282" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="20" fill="#EDEBFA" fill-opacity=".8">M</text><text x="218" y="282" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="20" fill="#EDEBFA" fill-opacity=".8">L</text><text x="254" y="282" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="20" fill="#EDEBFA" fill-opacity=".8">XL</text>
+</g></g>
+</svg>
