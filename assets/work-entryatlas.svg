@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">EntryAtlas</title><desc id="d">Campus entrance accessibility guide. A searchable guide to ramps, lifts and step-free entrances, with a reviewer queue so visitors can submit and verify corrections. Built with React, TypeScript, Supabase, PostgreSQL.</desc>
+<defs><radialGradient id="g" cx="0.83" cy=".5" r=".55"><stop offset="0" stop-color="#B9A6FF" stop-opacity=".10"/><stop offset="1" stop-color="#B9A6FF" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="320" rx="22" fill="#161A33"/>
+<rect width="1200" height="320" rx="22" fill="url(#g)"/>
+<text x="64" y="96" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="46" fill="#EDEBFA">EntryAtlas</text>
+<text x="66" y="128" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#B9A6FF">Campus entrance accessibility guide</text>
+<text x="64" y="168" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">A searchable guide to ramps, lifts and step-free entrances, with a</text><text x="64" y="198" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">reviewer queue so visitors can submit and verify corrections.</text>
+<text x="66" y="262" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#9196BC">React, TypeScript, Supabase, PostgreSQL</text>
+<g transform="translate(760 10)"><g transform="translate(40 30)">
+<path d="M150 40H330V220H150V150M150 110V40" fill="none" stroke="#EDEBFA" stroke-opacity=".7" stroke-width="2"/>
+<path d="M190 80H290M190 110H290M190 140H260" stroke="#EDEBFA" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+<g stroke="#EDEBFA" stroke-opacity=".4" stroke-width="1.5"><path d="M118 112V148M126 112V148M134 112V148M142 112V148"/></g>
+<path d="M70 196L146 150" stroke="#B9A6FF" stroke-opacity=".6" stroke-width="2"/>
+<text x="62" y="224" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9196BC">ramp</text>
+<text x="102" y="102" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9196BC">steps</text>
+<path d="M10 214C40 214 54 206 70 196L146 150C150 146 152 140 158 130" fill="none" stroke="#B9A6FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="230" stroke-dashoffset="230">
+ <animate attributeName="stroke-dashoffset" values="230;0;0;230" keyTimes="0;.45;.9;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".5 0 .3 1;0 0 1 1;0 0 1 1"/>
+</path>
+<circle cx="10" cy="214" r="5" fill="#B9A6FF"/>
+<g transform="translate(158 128)">
+ <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.42;.5;.9;1" dur="6s" repeatCount="indefinite"/>
+  <circle r="16" fill="#B9A6FF" opacity=".25"/><circle r="6" fill="#B9A6FF"/>
+ </g>
+</g>
+<text x="250" y="258" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9196BC">step-free entrance</text>
+</g></g>
+</svg>

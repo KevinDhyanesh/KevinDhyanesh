@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">About Kevin</title>
+<desc id="d">I'm a Computer Science and Business Systems student who likes turning real-world data into tools people can use. Most of my work sits where machine learning, data analytics and web development meet.</desc>
+<style> .tx { fill: #1F2340; } .mu { fill: #5A5F86; } .bar { fill: #F7B07C; }
+ @media (prefers-color-scheme: dark) { .tx { fill: #EDEBFA; } .mu { fill: #9196BC; } } </style>
+<rect class="bar" x="4" y="24" width="4" height="132" rx="2"/>
+<text class="tx" x="40" y="62" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="31">I'm a Computer Science and Business Systems student who likes</text>
+<text class="tx" x="40" y="104" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="31">turning real-world data into tools people can use.</text>
+<text class="mu" x="40" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">Most of my work sits where machine learning, data analytics and web development meet.</text>
+</svg>

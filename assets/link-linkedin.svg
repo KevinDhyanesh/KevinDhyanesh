@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img" aria-label="LinkedIn">
+<style> .tx { fill: #1F2340; } @media (prefers-color-scheme: dark) { .tx { fill: #EDEBFA; } } </style>
+<text class="tx" x="60.0" y="25" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="22">LinkedIn</text>
+<path d="M15.0 33H105.0" stroke="#B9A6FF" stroke-width="2" stroke-linecap="round"/>
+</svg>
