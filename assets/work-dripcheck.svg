@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
-<title id="t">FitCheck</title><desc id="d">Clothing size recommendation. Reads a brand&#x27;s size-chart photo, detects inches or centimetres and recommends the best size with a fit score. Built with JavaScript, HTML, CSS.</desc>
+<title id="t">DripCheck</title><desc id="d">Clothing size recommendation. Reads a brand&#x27;s size-chart photo, detects inches or centimetres and recommends the best size with a fit score. Built with JavaScript, HTML, CSS.</desc>
 <defs><radialGradient id="g" cx="0.17" cy=".5" r=".55"><stop offset="0" stop-color="#F2A7C3" stop-opacity=".10"/><stop offset="1" stop-color="#F2A7C3" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="320" rx="22" fill="#161A33"/>
 <rect width="1200" height="320" rx="22" fill="url(#g)"/>
-<text x="470" y="96" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="46" fill="#EDEBFA">FitCheck</text>
+<text x="470" y="96" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="46" fill="#EDEBFA">DripCheck</text>
 <text x="472" y="128" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#F2A7C3">Clothing size recommendation</text>
 <text x="470" y="168" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">Reads a brand&#x27;s size-chart photo, detects inches or centimetres</text><text x="470" y="198" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#EDEBFA" fill-opacity=".86">and recommends the best size with a fit score.</text>
 <text x="472" y="262" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#9196BC">JavaScript, HTML, CSS</text>
