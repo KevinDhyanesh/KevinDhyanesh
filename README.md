@@ -18,6 +18,13 @@
 
 <a href="https://github.com/KevinDhyanesh/DripCheck"><img src="assets/work-dripcheck.svg" alt="DripCheck: clothing size recommendation" width="100%"/></a>
 
+<img src="assets/h-shipped.svg" alt="Shipped" width="100%"/>
+
+<p>
+  <img src="assets/ship-dripcheck.svg" alt="DripCheck: liquid fit studio that finds your size from the brand's chart" height="40"/>
+  <a href="https://fitcheck-70re.onrender.com"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
+</p>
+
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%"/>
 
 <img src="assets/toolkit.svg" alt="Python, Java, C, C++, SQL, PHP, JavaScript, TypeScript, scikit-learn, pandas, NumPy, Jupyter, React, Flask, Streamlit, Three.js, HTML, CSS, MySQL, PostgreSQL, Supabase, Solidity, Tableau, Power BI, Plotly, Git" width="100%"/>
