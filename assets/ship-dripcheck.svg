@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="40" viewBox="0 0 560 40" role="img" aria-label="DripCheck, a liquid fit studio that finds your size from a brand's size chart">
+<style> .tx { fill: #1F2340; } .mu { fill: #6A6F96; } @media (prefers-color-scheme: dark) { .tx { fill: #EDEBFA; } .mu { fill: #9196BC; } } </style>
+<text class="tx" x="2" y="26" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="24">DripCheck</text>
+<text class="mu" x="128" y="25" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16">liquid fit studio · finds your size from the brand&#x27;s chart</text>
+</svg>

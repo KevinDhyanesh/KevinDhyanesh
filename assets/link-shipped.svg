@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img" aria-label="shipped">
+<style> .tx { fill: #1F2340; } @media (prefers-color-scheme: dark) { .tx { fill: #EDEBFA; } } </style>
+<text class="tx" x="60" y="25" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="22">shipped ↗</text>
+<path d="M12 33H108" stroke="#F7B07C" stroke-width="2" stroke-linecap="round"/>
+</svg>
