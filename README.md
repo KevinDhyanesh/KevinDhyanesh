@@ -16,7 +16,7 @@
 
 <a href="https://github.com/KevinDhyanesh/Entryatlas"><img src="assets/work-entryatlas.svg" alt="EntryAtlas: campus entrance accessibility guide" width="100%"/></a>
 
-<a href="https://github.com/KevinDhyanesh/FitCheck"><img src="assets/work-fitcheck.svg" alt="FitCheck: clothing size recommendation" width="100%"/></a>
+<a href="https://github.com/KevinDhyanesh/DripCheck"><img src="assets/work-dripcheck.svg" alt="DripCheck: clothing size recommendation" width="100%"/></a>
 
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%"/>
 
