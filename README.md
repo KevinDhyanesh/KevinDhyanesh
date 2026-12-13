@@ -22,7 +22,7 @@
 
 <p>
   <img src="assets/ship-dripcheck.svg" alt="DripCheck: liquid fit studio that finds your size from the brand's chart" height="40"/>
-  <a href="https://fitcheck-70re.onrender.com"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
+  <a href="https://dripcheck-kappa.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
 </p>
 
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%"/>
