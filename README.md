@@ -25,6 +25,11 @@
   <a href="https://dripcheck-kappa.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
 </p>
 
+<p>
+  <img src="assets/ship-stacksense.svg" alt="StackSense 3D: turns a dispatch bill into a 3D truck-loading plan. Demo, work in progress" height="40"/>
+  <a href="https://stacksense-3d.vercel.app"><img src="assets/link-demo.svg" alt="demo" height="40"/></a>
+</p>
+
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%"/>
 
 <img src="assets/toolkit.svg" alt="Python, Java, C, C++, SQL, PHP, JavaScript, TypeScript, scikit-learn, pandas, NumPy, Jupyter, React, Flask, Streamlit, Three.js, HTML, CSS, MySQL, PostgreSQL, Supabase, Solidity, Tableau, Power BI, Plotly, Git" width="100%"/>
