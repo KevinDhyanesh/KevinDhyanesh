@@ -21,6 +21,11 @@
 <img src="assets/h-shipped.svg" alt="Shipped" width="100%"/>
 
 <p>
+  <img src="assets/ship-livecase.svg" alt="LiveCase: AI interviewer for consulting case practice, built on real Indian company data" height="40"/>
+  <a href="https://livecase-five.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
+</p>
+
+<p>
   <img src="assets/ship-dripcheck.svg" alt="DripCheck: liquid fit studio that finds your size from the brand's chart" height="40"/>
   <a href="https://dripcheck-kappa.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
 </p>
