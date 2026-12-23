@@ -34,7 +34,4 @@
 
 <img src="assets/h-contrib.svg" alt="Contributions" width="100%"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KevinDhyanesh/KevinDhyanesh/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/KevinDhyanesh/KevinDhyanesh/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%"/>
-</picture>
+<img src="https://raw.githubusercontent.com/KevinDhyanesh/KevinDhyanesh/output/contributions.svg" alt="My commits over the last three months, drawn as stars in a night sky" width="100%"/>
