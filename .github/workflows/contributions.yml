@@ -1,0 +1,33 @@
+name: Contributions
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # every morning, 06:47 in India
+  workflow_dispatch:
+  push:
+    branches: [main, claude/keen-thompson-yf5qg7]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Draw the night sky
+        run: python3 scripts/night_sky.py
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to the output branch
+        if: github.ref == 'refs/heads/main'
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
