@@ -3,8 +3,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kevin-dhyanesh-vr-3480a7357"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://kevindhyanesh.vercel.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="40"/></a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/KevinDhyanesh?tab=repositories"><img src="assets/link-repos.svg" alt="All repositories" height="40"/></a>
 </p>
 
