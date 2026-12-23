@@ -5,7 +5,7 @@ on:
     - cron: "17 1 * * *" # every morning, 06:47 in India
   workflow_dispatch:
   push:
-    branches: [main, claude/keen-thompson-yf5qg7]
+    branches: [main]
 
 permissions:
   contents: write
