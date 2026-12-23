@@ -10,13 +10,13 @@
 
 <img src="assets/h-work.svg" alt="Selected work" width="100%"/>
 
-<a href="https://github.com/KevinDhyanesh/Reclaim-Ewaste"><img src="assets/work-reclaim.svg" alt="Reclaim E-Waste: device tracking and assessment" width="100%"/></a>
+<a href="https://github.com/KevinDhyanesh/stacksense-3d"><img src="assets/work-stacksense.svg" alt="StackSense 3D: truck loading planner" width="100%"/></a>
 
-<a href="https://github.com/KevinDhyanesh/Crop-Suggestion-and-Yield-Prediction-using-Machine-Learning"><img src="assets/work-crop.svg" alt="Crop Suggestion: historical yield explorer" width="100%"/></a>
-
-<a href="https://github.com/KevinDhyanesh/Entryatlas"><img src="assets/work-entryatlas.svg" alt="EntryAtlas: campus entrance accessibility guide" width="100%"/></a>
+<a href="https://github.com/KevinDhyanesh/LiveCase"><img src="assets/work-livecase.svg" alt="LiveCase: AI interviewer for consulting cases" width="100%"/></a>
 
 <a href="https://github.com/KevinDhyanesh/DripCheck"><img src="assets/work-dripcheck.svg" alt="DripCheck: clothing size recommendation" width="100%"/></a>
+
+<a href="https://github.com/KevinDhyanesh/tsfmgrid"><img src="assets/work-tsfmgrid.svg" alt="tsfmgrid: next-day electricity demand forecasts" width="100%"/></a>
 
 <img src="assets/h-shipped.svg" alt="Shipped" width="100%"/>
 
