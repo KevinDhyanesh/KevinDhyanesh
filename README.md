@@ -18,21 +18,14 @@
 
 <a href="https://github.com/KevinDhyanesh/tsfmgrid"><img src="assets/work-tsfmgrid.svg" alt="tsfmgrid: next-day electricity demand forecasts" width="100%"/></a>
 
-<img src="assets/h-shipped.svg" alt="Shipped" width="100%"/>
+<img src="assets/h-live.svg" alt="Try it live" width="100%"/>
 
-<p>
-  <img src="assets/ship-livecase.svg" alt="LiveCase: AI interviewer for consulting case practice, built on real Indian company data" height="40"/>
-  <a href="https://livecase-five.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
-</p>
-
-<p>
-  <img src="assets/ship-dripcheck.svg" alt="DripCheck: liquid fit studio that finds your size from the brand's chart" height="40"/>
-  <a href="https://dripcheck-kappa.vercel.app"><img src="assets/link-shipped.svg" alt="shipped" height="40"/></a>
-</p>
-
-<p>
-  <img src="assets/ship-stacksense.svg" alt="StackSense 3D: turns a dispatch bill into a 3D truck-loading plan. Demo, work in progress" height="40"/>
-  <a href="https://stacksense-3d.vercel.app"><img src="assets/link-demo.svg" alt="demo" height="40"/></a>
+<p align="center">
+  <a href="https://stacksense-3d.vercel.app"><img src="assets/live-stacksense.svg" alt="Try StackSense 3D live" height="40"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://livecase-five.vercel.app"><img src="assets/live-livecase.svg" alt="Try LiveCase live" height="40"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://dripcheck-kappa.vercel.app"><img src="assets/live-dripcheck.svg" alt="Try DripCheck live" height="40"/></a>
 </p>
 
 <img src="assets/h-toolkit.svg" alt="Toolkit" width="100%"/>
