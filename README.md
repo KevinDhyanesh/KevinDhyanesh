@@ -14,6 +14,8 @@
 
 <a href="https://github.com/KevinDhyanesh/LiveCase"><img src="assets/work-livecase.svg" alt="LiveCase: AI interviewer for consulting cases" width="100%"/></a>
 
+<a href="https://github.com/KevinDhyanesh/prove-me-wrong"><img src="assets/work-prove-me-wrong.svg" alt="Prove Me Wrong: pushback for product ideas" width="100%"/></a>
+
 <a href="https://github.com/KevinDhyanesh/DripCheck"><img src="assets/work-dripcheck.svg" alt="DripCheck: clothing size recommendation" width="100%"/></a>
 
 <a href="https://github.com/KevinDhyanesh/tsfmgrid"><img src="assets/work-tsfmgrid.svg" alt="tsfmgrid: next-day electricity demand forecasts" width="100%"/></a>
@@ -24,6 +26,8 @@
   <a href="https://stacksense-3d.vercel.app"><img src="assets/live-stacksense.svg" alt="Try StackSense 3D live" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://livecase-five.vercel.app"><img src="assets/live-livecase.svg" alt="Try LiveCase live" height="40"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://prove-me-wrong-one.vercel.app"><img src="assets/live-prove-me-wrong.svg" alt="Try Prove Me Wrong live" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://dripcheck-kappa.vercel.app"><img src="assets/live-dripcheck.svg" alt="Try DripCheck live" height="40"/></a>
 </p>
